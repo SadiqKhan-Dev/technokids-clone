@@ -2,7 +2,7 @@ import React from 'react';
 import TechnoKidsHero from './components/TechnoKidsHero';
 import ProgramOverview from './components/ProgramOverview';
 import CurriculumWeek from './components/CurriculumWeek';
-import Month2Header from "../src/components/Month2Header.jsx"
+import Month2Header from "./components/Month2Header.jsx"
 
 const week1Data = {
   monthTitle: "Month 1 — Explore & Build",
