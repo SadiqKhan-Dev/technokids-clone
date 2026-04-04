@@ -1,8 +1,15 @@
 import React from 'react';
 import TechnoKidsHero from './components/TechnoKidsHero';
 import ProgramOverview from './components/ProgramOverview';
+import AILearningPath from './components/AILearningPath';
+import StudentProjects from './components/StudentProjects';
+import SkillsTech from './components/SkillsTech';
+import InstructorGuide from './components/InstructorGuide';
+import FutureCareers from './components/FutureCareers';
+import ParentTestimonials from './components/ParentTestimonials';
 import CurriculumWeek from './components/CurriculumWeek';
 import Month2Header from "./components/Month2Header.jsx"
+import Footer from './components/Footer';
 
 const week1Data = {
   monthTitle: "Month 1 — Explore & Build",
@@ -47,7 +54,7 @@ const week1Data = {
 
 
 const week2Data = {
-  monthTitle: "Month 1 — Explore & Build", // Same as Month 1 header
+  monthTitle: "Month 1 — Explore & Build",
   monthDescription: "Students touch hardware for the first time. No theory dumps, no slide decks — pure hands-on exploration. Electricity, circuits, LEDs, buttons, buzzers. mBlock is introduced in Week 3 as a superpower, not a subject. Every class ends with something that works.",
   tags: ["Weeks 1-4", "12 classes · 24 hours", "Arduino basics", "LEDs, sensors, buzzers", "mBlock intro Week 3"],
   weekNumber: "WEEK 2",
@@ -131,8 +138,7 @@ const week4Data = {
   monthTitle: "Month 1 — Explore & Build",
   monthDescription: "Students touch hardware for the first time. No theory dumps, no slide decks — pure hands-on exploration. Electricity, circuits, LEDs, buttons, buzzers. mBlock is introduced in Week 3 as a superpower, not a subject. Every class ends with something that works.",
   tags: ["Weeks 1-4", "12 classes · 24 hours", "Arduino basics", "LEDs, sensors, buzzers", "mBlock intro Week 3"],
-  // Is week mein hum header nahi dikhayenge kyuki ye Month 1 ka last part hai
-  showMonthHeader: false, 
+  showMonthHeader: false,
   weekNumber: "WEEK 4",
   weekTitle: "Light Sensors — Robot Eyes + Month 1 Mini Showcase",
   weekSubtitle: "First real sensor. Automatic night light. Students design their own system, then present it.",
@@ -172,7 +178,11 @@ function App() {
     <div className="min-h-screen bg-white">
       <TechnoKidsHero />
       <ProgramOverview />
-      {/* Week 1 */}
+      <AILearningPath />
+      <StudentProjects />
+      <SkillsTech />
+      
+      {/* Curriculum Weeks */}
       <CurriculumWeek weekData={week1Data} />
       <CurriculumWeek weekData={week2Data} />
       <CurriculumWeek weekData={week3Data} />
@@ -181,7 +191,10 @@ function App() {
       {/* Month 2 Start */}
       <Month2Header />
       
-      {/* Jab aap Week 2 ka screenshot bhejenge, hum isi tarah week2Data banakar component add karenge */}
+      <InstructorGuide />
+      <FutureCareers />
+      <ParentTestimonials />
+      <Footer />
     </div>
   );
 }
