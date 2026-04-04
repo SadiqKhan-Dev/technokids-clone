@@ -128,6 +128,9 @@ const week3Data = {
 };
 
 const week4Data = {
+  monthTitle: "Month 1 — Explore & Build",
+  monthDescription: "Students touch hardware for the first time. No theory dumps, no slide decks — pure hands-on exploration. Electricity, circuits, LEDs, buttons, buzzers. mBlock is introduced in Week 3 as a superpower, not a subject. Every class ends with something that works.",
+  tags: ["Weeks 1-4", "12 classes · 24 hours", "Arduino basics", "LEDs, sensors, buzzers", "mBlock intro Week 3"],
   // Is week mein hum header nahi dikhayenge kyuki ye Month 1 ka last part hai
   showMonthHeader: false, 
   weekNumber: "WEEK 4",
